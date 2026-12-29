@@ -7,6 +7,7 @@ This project only holds the downloads.
 ## Games
 
 - [Dungeon Crawler](#dungeon-crawler): a small dungeon game for Windows
+- [Al Etsop](#al-etsop): a parcel non-delivery simulator for Windows
 
 ## Dungeon Crawler
 
@@ -26,3 +27,18 @@ It needs 64-bit Windows 10 or 11 and a graphics card with Vulkan. `READ ME FIRST
 Say what happened and which version you play. It stands in the menu on Esc.
 
 The game is made with the [Godot Engine](https://godotengine.org); the licenses are in the zip.
+
+## Al Etsop
+
+An early version of a serious job simulator for Windows, for one player. You are a postal worker in a quiet suburb, and it is your job to miss people. Load the van, leave a "Sorry we missed you" slip at 15 doors without ringing, and take the parcels to the relay shop farthest from the customers. A working day takes about 16 minutes.
+
+### Download
+
+1. Open [the Al Etsop releases](https://github.com/Raigato/game-releases/releases?q=%22Al+Etsop%22) and download the zip of the newest version.
+2. Right-click the zip, then **Extract All**. Do not start the game from inside the zip.
+3. Double-click **AlEtsop** in the new folder.
+4. Windows may say "Windows protected your PC", as the game is not signed. Click **More info**, then **Run anyway**.
+
+It needs 64-bit Windows and has only been tried on one fast PC so far. `READ ME FIRST.txt` in the zip has the keys. Your rank and date are saved on your PC.
+
+The game is a parody: its companies and its people are fictional. It is made with [Unity](https://unity.com); the licenses are in the zip.
