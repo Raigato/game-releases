@@ -1,6 +1,6 @@
 # Game Releases
 
-Downloads of my games. Every version of every game is on the [Releases](https://github.com/Raigato/game-releases/releases) page, with the name of the game in its title.
+Downloads of my games. Each game has one page on the [Releases](https://github.com/Raigato/game-releases/releases) page, with all its versions inside, newest first.
 
 This project only holds the downloads.
 
@@ -21,7 +21,7 @@ A dungeon game for Windows, for one player. You fight your way through old tombs
 
 ### Download
 
-1. Open [the Dungeon Crawler releases](https://github.com/Raigato/game-releases/releases?q=%22Dungeon+Crawler%22) and download the zip of the newest version. The date is its name.
+1. Open [the Dungeon Crawler page](https://github.com/Raigato/game-releases/releases/tag/dungeon-crawler) and download the newest version, first in the list. The date is its name.
 2. Right-click the zip, then **Extract All**. Do not start the game from inside the zip.
 3. Double-click **DungeonCrawler** in the new folder.
 4. Windows may say "Windows protected your PC", as the game is not signed. Click **More info**, then **Run anyway**.
@@ -41,7 +41,7 @@ An early version of a serious job simulator for Windows, for one player. You are
 
 ### Download
 
-1. Open [the Al Etsop releases](https://github.com/Raigato/game-releases/releases?q=%22Al+Etsop%22) and download the zip of the newest version.
+1. Open [the Al Etsop page](https://github.com/Raigato/game-releases/releases/tag/al-etsop) and download the newest version, first in the list.
 2. Right-click the zip, then **Extract All**. Do not start the game from inside the zip.
 3. Double-click **AlEtsop** in the new folder.
 4. Windows may say "Windows protected your PC", as the game is not signed. Click **More info**, then **Run anyway**.
