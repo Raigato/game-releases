@@ -30,7 +30,7 @@ The game is made with the [Godot Engine](https://godotengine.org); the licenses 
 
 ## Al Etsop
 
-An early version of a serious job simulator for Windows, for one player. You are a postal worker in a quiet suburb, and it is your job to miss people. Load the van, leave a "Sorry we missed you" slip at 15 doors without ringing, and take the parcels to the relay shop farthest from the customers. A working day takes about 16 minutes.
+An early version of a serious job simulator for Windows, for one player. You are a postal worker in a quiet suburb, and it is your job to miss people. Load the van, leave an "Avis de passage" at 15 doors, and take the parcels to the relay shop farthest from the customers. Spend your wages on equipment, up to a full ghillie suit, and mind the dogs. A working day takes about 16 minutes. The game is in French.
 
 ### Download
 
@@ -39,6 +39,6 @@ An early version of a serious job simulator for Windows, for one player. You are
 3. Double-click **AlEtsop** in the new folder.
 4. Windows may say "Windows protected your PC", as the game is not signed. Click **More info**, then **Run anyway**.
 
-It needs 64-bit Windows and has only been tried on one fast PC so far. `READ ME FIRST.txt` in the zip has the keys. Your rank and date are saved on your PC.
+It needs 64-bit Windows and has only been tried on one fast PC so far. `LISEZ-MOI (READ ME FIRST).txt` in the zip has the keys, in French. Your rank, date, money and purchases are saved on your PC.
 
 The game is a parody: its companies and its people are fictional. It is made with [Unity](https://unity.com); the licenses are in the zip.
